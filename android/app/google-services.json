@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412468312551",
+    "project_id": "food-fox-ba637",
+    "storage_bucket": "food-fox-ba637.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412468312551:android:7912c085f7bc4527696542",
+        "android_client_info": {
+          "package_name": "com.example.food_fox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBr_kNWDWkuah4-CcbwMfw_t9w2WSM5WyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,35 @@
+class AppImages {
+  static const String appLogo = "assets/images/AppIcon.svg";
+  static const String foodfox = "assets/images/foodfox.png";
+  static const String onboarding = "assets/images/onboarding.png";
+ static const String deliveryboy = "assets/images/deliveryboy.png";
+  static const String welcomescreenimage = "assets/Rectangle 40.png";
+  static const String influencer = "assets/images/influencer.png";
+  static const String biryani = "assets/images/biryani.png";
+  static const String burger = "assets/images/burger.png";
+  static const String pizza = "assets/images/pizza.png";
+  static const String brownie= "assets/images/brownie.png";
+  static const String chinese = "assets/images/chinese.png";
+  static const String pasta= "assets/images/pasta.png";
+  static const String coffee = "assets/images/coffee.png";
+  static const String iconbuiletin = "assets/bulletin.svg";
+  static const String home = "assets/home.svg";
+  static const String dimond = "assets/dimond.svg";
+  static const String gopremium= "assets/Gopremium.png";
+  static const String placeabet= "assets/image 1.png";
+  static const String cricket= "assets/Cricket.svg";
+  static const String userimage = "assets/User image.png";
+  static const String completedsuccess = "assets/Group.svg";
+  static const String coins = "assets/coins.svg";
+  static const String bigcoin = "assets/bigcoin.svg";
+  static const String giftbox= "assets/giftbox.png";
+  static const String rbion= "assets/ribbon.svg";
+// static const String iconperson= "assets/bx_user.svg";
+// static const String iconprediction = "assets/prediction.svg";
+// static const String iconbuiletin = "assets/bulletin.svg";
+// static const String home = "assets/home.svg";
+// static const String dimond = "assets/dimond.svg";
+// static const String gopremium= "assets/Gopremium.png";
+// static const String placeabet= "assets/image 1.png";
+// static const String cricket= "assets/Cricket.svg";
+}
